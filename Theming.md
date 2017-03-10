@@ -2,7 +2,7 @@ To take advantage of theming, you must be using scss.
 
 Firstly import the required functions and mixins into your scss file.
 ```scss
-@import '~@material-design/preact/styles';
+@import '~@material-design/preact/theme';
 ```
 **NOTE: You can replace `preact` above with the framework you are using (e.g. angular).**
 
