@@ -56,3 +56,4 @@ $my-brand-palette: (
     A400: #FF1744 light,
     A700: #D50000 light,
 }
+```
