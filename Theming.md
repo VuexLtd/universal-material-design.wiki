@@ -36,3 +36,23 @@ For example
 Red => red
 Light Blue => light-blue
 ```
+
+## Custom Palette
+If you would like to use a palette not provided by material, for custom branding for example, you can easily create one like so:
+```scss
+$my-brand-palette: (
+    50: #FFEBEE dark, // dark means any text used on top of this colour should be dark
+    100: #FFCDD2 dark,
+    200: #EF9A9A dark,
+    300: #E57373 dark,
+    400: #EF5350 light,  // light means any text used on top of this colour should be light
+    500: #F44336 light,
+    600: #E53935 light,
+    700: #D32F2F light,
+    800: #C62828 light,
+    900: #B71C1C light,
+    A100: #FF8A80 dark,
+    A200: #FF5252 light,
+    A400: #FF1744 light,
+    A700: #D50000 light,
+}
